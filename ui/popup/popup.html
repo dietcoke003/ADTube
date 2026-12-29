@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADTube</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="shortcut-runtime.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <img src="../../assets/icons/icon48.png" alt="" width="42" height="42">
+      <div><h1>ADTube</h1><p>Playback controls</p></div>
+    </header>
+
+    <section class="speed" aria-labelledby="speed-title">
+      <div class="split">
+        <h2 id="speed-title">Playback speed</h2>
+        <label class="small-toggle"><input type="checkbox" data-sync="enabled" disabled> Controls on</label>
+      </div>
+      <div class="presets" aria-label="Speed presets">
+        <button type="button" data-speed="0.75">0.75×</button>
+        <button type="button" data-speed="1">1×</button>
+        <button type="button" data-speed="1.5">1.5×</button>
+        <button type="button" data-speed="2">2×</button>
+      </div>
+      <p id="speed-status" role="status">Applies to media in the current tab.</p>
+    </section>
+
+    <section class="panels" aria-label="Settings">
+      <details open>
+        <summary>YouTube ad controls</summary>
+        <div class="settings">
+          <label>Block common ad requests <input type="checkbox" data-local="youtubeNetwork" disabled></label>
+          <label>Click available Skip buttons <input type="checkbox" data-local="youtubeSkip" disabled></label>
+          <label>Mute detected video ads <input type="checkbox" data-local="youtubeQuiet" disabled></label>
+          <label>Hide common promo panels <input type="checkbox" data-local="youtubeHide" disabled></label>
+        </div>
+      </details>
+      <details id="keyboard">
+        <summary>Keyboard shortcuts</summary>
+        <div class="editor">
+          <p>Focus a key field and press a key or scroll. Wheel shortcuts work over the on-page controller.</p>
+          <div id="shortcuts"></div>
+          <div class="editor-actions">
+            <button id="add" type="button" disabled>Add shortcut</button>
+            <button id="save" type="button" disabled>Save changes</button>
+          </div>
+          <p id="shortcut-status" role="status"></p>
+        </div>
+      </details>
+    </section>
+    <p id="settings-status" role="status"></p>
+  </main>
+</body>
+</html>

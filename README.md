@@ -6,7 +6,7 @@
 
 ADTube is a browser extension that gives you quick control over video and audio playback, with optional tools for reducing common YouTube ad interruptions. It puts speed presets, keyboard shortcuts, and YouTube settings in one toolbar popup, so you can adjust how you watch or listen without digging through a site's player menus.
 
-**[Download ADTube v1.0.1 for Chrome](https://github.com/sharathsalaar/ADTube/releases/download/v1.0.1/adtube-v1.0.1.zip)** · [Release notes](https://github.com/sharathsalaar/ADTube/releases/tag/v1.0.1) · [Report a problem](https://github.com/sharathsalaar/ADTube/issues/new/choose)
+**[Download ADTube v1.0.1 for Chrome](https://github.com/dietcoke003/ADTube/releases/download/v1.0.1/adtube-v1.0.1.zip)** · [Release notes](https://github.com/dietcoke003/ADTube/releases/tag/v1.0.1) · [Report a problem](https://github.com/dietcoke003/ADTube/issues/new/choose)
 
 ## Install in Chrome
 

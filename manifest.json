@@ -1,0 +1,97 @@
+{
+  "action": {
+    "default_icon": {
+      "19": "assets/icons/icon19.png",
+      "38": "assets/icons/icon38.png",
+      "48": "assets/icons/icon48.png"
+    },
+    "default_popup": "ui/popup/popup.html",
+    "default_title": "ADTube"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "all_frames": true,
+      "exclude_matches": [
+        "https://hangouts.google.com/*",
+        "https://meet.google.com/*"
+      ],
+      "js": [
+        "content-bridge.js"
+      ],
+      "match_about_blank": true,
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    },
+    {
+      "all_frames": true,
+      "css": [
+        "styles/inject.css"
+      ],
+      "exclude_matches": [
+        "https://hangouts.google.com/*",
+        "https://meet.google.com/*"
+      ],
+      "js": [
+        "inject.js"
+      ],
+      "match_about_blank": true,
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file:///*"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.youtube-nocookie.com/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_start",
+      "js": [
+        "youtube/player.js"
+      ],
+      "css": [
+        "youtube/player.css"
+      ]
+    }
+  ],
+  "description": "Playback shortcuts for web video and audio, plus controls for common YouTube ad interruptions.",
+  "icons": {
+    "128": "assets/icons/icon128.png",
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "minimum_chrome_version": "111",
+  "name": "ADTube",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "short_name": "ADTube",
+  "version": "1.0.0",
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.youtube-nocookie.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "framecue_youtube_ads",
+        "enabled": true,
+        "path": "youtube/rules.json"
+      }
+    ]
+  }
+}

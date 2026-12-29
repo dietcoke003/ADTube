@@ -1,0 +1,5 @@
+_metadata/
+*.zip
+*.pem
+Thumbs.db
+.DS_Store

@@ -3,8 +3,7 @@
   ytd-promoted-sparkles-web-renderer,
   ytd-in-feed-ad-layout-renderer,
   ytd-banner-promo-renderer,
-  ytd-player-legacy-desktop-watch-ads-renderer,
-  .ytp-ad-overlay-container
+  ytd-player-legacy-desktop-watch-ads-renderer
 ) {
   display: none !important;
 }
